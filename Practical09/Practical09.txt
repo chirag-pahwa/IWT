@@ -1,0 +1,16 @@
+PRACTICAL NO.: 9
+
+PRACTICAL TITLE: Design an Interactive Student Portal Webpage Using HTML5, Internal CSS, and Inline JavaScript.
+
+AIM: To understand and implement internal CSS styling (<style>) to create a styled, interactive student dashboard and help desk form.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5, CSS3.
+
+DESCRIPTION: This practical presents a "Student Portal" webpage featuring a top navigation bar with internal anchor links (#dash for Home and #help for Help Desk)
+styled using internal CSS. Inside a centered content container (.box), it displays a highlighted notice banner (.msg) announcing the IWT Practical File Evaluation date,
+a welcome dashboard section (#dash) showing student details (Name, Roll No, and Group), and a Help Desk section (#help) with a query submission form.
+
+
+OUTPUT: A styled student portal webpage displaying an announcement banner, student profile details, and an interactive help desk query form with instant submission feedback.
