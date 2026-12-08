@@ -1,0 +1,22 @@
+PRACTICAL NO.: 19
+
+PRACTICAL TITLE:
+Designing a Student Portal Webpage using Bootstrap Components (Navbar, Cards, Forms, and Buttons).
+
+AIM:
+To build a responsive student portal interface using Bootstrap components including a navigation bar, cards, grid layout, form controls, and styled buttons.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5, CSS3, and Bootstrap 5.
+
+DESCRIPTION:
+This practical creates a Chitkara Portal webpage on a light background featuring a dark top navigation bar with Home and Courses links.
+Below the navbar, a two-column Bootstrap grid displays a Student Profile card (with student details and a primary View Attendance button)
+alongside a Leave Application card containing a text input form and a green Submit button.
+
+OUTPUT:
+A clean, responsive student portal webpage displaying a dark navigation bar at the top, a Student Profile card with a blue View Attendance button on the left,
+and a Leave Application form card with a reason input field and green Submit button on the right.
