@@ -1,0 +1,18 @@
+PRACTICAL NO.: 8
+
+PRACTICAL TITLE: Implement SEO Meta Tags, Favicon, and Semantic Structure in an HTML5 Webpage.
+
+AIM: To understand and implement essential <head> metadata tags (charset, viewport, description, keywords, author), custom favicons using <link>, 
+and semantic layout elements (<header>, <main>, <section>, <article>, <footer>) for search engine optimization and responsive design.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5.
+
+DESCRIPTION: This practical presents an SEO-friendly course webpage titled "IWT Course | Chitkara CSE" for the Web Technologies (26CSE0106) subject.
+Inside the <head> section, it configures UTF-8 character encoding, responsive viewport scaling, page description, relevant search keywords, author attribution,
+and a custom PNG favicon ("favicon.png"). Inside the <body>, it organizes content cleanly using semantic HTML5 tags:
+a <header> with the course title and university name, a <main> container holding a <section> ("About the Course") and an <article> ("Key Learnings" listed via <ul>),
+and a <footer> displaying copyright and student details.
+
+OUTPUT: A well-structured, SEO-optimized webpage featuring a custom browser tab icon, responsive viewport metadata, and organized course overview and key learning sections.
