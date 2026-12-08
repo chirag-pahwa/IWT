@@ -1,0 +1,23 @@
+PRACTICAL NO.: 2
+
+PRACTICAL TITLE: Create a Personal Profile Webpage Using Basic HTML5 Text Formatting Tags.
+
+AIM: To design and develop a structured personal profile webpage using fundamental HTML5 document tags and text formatting elements.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5.
+
+DESCRIPTION: This practical demonstrates the basic structure of an HTML5 webpage 
+and how to organize content using various text formatting tags.
+It includes headings for hierarchy, paragraphs for biographical details, text styling tags (emphasis, strong, mark, bold, italic, and underline)
+to highlight key information, a clickable mailto hyperlink for contact details, a horizontal rule for visual separation, 
+and a small footer containing a copyright symbol.
+
+OUTPUT: A personal profile webpage displaying the 
+* student's name
+* academic program
+* brief introduction
+* first-semester subjects 
+* clickable email address
+* copyright notice.
