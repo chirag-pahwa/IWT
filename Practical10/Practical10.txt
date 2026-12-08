@@ -1,0 +1,13 @@
+PRACTICAL NO.: 10
+
+PRACTICAL TITLE: Design an Accessible Student Portal Webpage Using ARIA Attributes, Skip Links, and Focus Indicators.
+
+AIM: To understand and implement web accessibility (WCAG) best practices using skip navigation links, ARIA attributes (aria-label, aria-required, aria-describedby), semantic landmarks, descriptive alt text, and visible keyboard focus outlines.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5 and CSS3.
+
+DESCRIPTION: This practical presents an "Accessible Student Portal" titled "Chitkara Accessible Portal" designed for screen readers and keyboard navigation. It includes a visually hidden "Skip to Content" link (.skip) that becomes visible on :focus to let keyboard users jump directly to the <main id="main-area"> section. The <nav> element uses aria-label="Portal Navigation" for clear screen-reader identification, while CSS :focus outlines highlight active inputs and buttons. Inside the Student Details section (#info), an image includes descriptive alt text ("Photo of student"). In the Quick Query form (#form), labels are properly linked via for attributes, the Full Name input uses required and aria-required="true", and the Roll No input uses aria-describedby="tip" to connect it with helper instructions.
+
+OUTPUT: An accessible student portal webpage supporting keyboard skip-navigation, clear focus indicators, descriptive image alternatives, and screen-reader-friendly form controls.
