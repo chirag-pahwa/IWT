@@ -1,0 +1,16 @@
+PRACTICAL NO.: 3
+
+PRACTICAL TITLE: Design a Semantic Webpage for a University Department Using HTML5.
+
+AIM: To Create a department webpage by implementing HTML5 semantic tags such as <header>, <nav>, <section>, <article>, <aside>, and <footer>
+to structure a webpage effectively.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5.
+
+DESCRIPTION: This practical presents a structured webpage for the Department of Computer Science & Engineering at Chitkara University, Punjab.
+It uses semantic layout tags to organize content into a header with internal navigation links (#about, #courses, #notices), an about section,
+a courses section featuring the B.E. CSE program, a sidebar notice board using an unordered list, and a footer with copyright details.
+
+OUTPUT: A semantic webpage displaying the CSE department overview, offered programs, department notice board, and footer information.
