@@ -1,0 +1,22 @@
+PRACTICAL NO.: 21
+
+PRACTICAL TITLE:
+Building an Optimized Responsive Event Gallery using CSS Grid and Lazy-Loaded Images.
+
+AIM:
+To create a performance-optimized, responsive image gallery webpage using CSS Grid, viewport meta tags, and image lazy loading.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5 and CSS3.
+
+DESCRIPTION:
+This practical creates an optimized TechFest 2026 Gallery webpage using a responsive CSS Grid layout (repeat(auto-fit, minmax(240px, 1fr))) with a 12px gap.
+It optimizes page load performance and prevents layout shifts by specifying explicit width and height attributes, responsive max-width styling,
+and the loading="lazy" attribute on images.
+
+OUTPUT:
+A responsive gallery webpage displaying the heading TechFest 2026 Gallery (Optimized) above a neatly spaced, auto-fitting grid of rounded event images 
+that adapt smoothly across different screen sizes.
