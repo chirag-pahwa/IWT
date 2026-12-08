@@ -1,0 +1,19 @@
+PRACTICAL NO.: 7
+
+PRACTICAL TITLE: Design a Validated Student Registration Form Using HTML5 Form Validation Attributes.
+
+AIM: To understand and implement client-side form validation using built-in HTML5 attributes 
+such as required, pattern, minlength, maxlength, min, max, and specialized input types without JavaScript.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5.
+
+DESCRIPTION: This practical presents a "Student Registration (Validated)" form built using the <form> tag 
+with the POST method and native HTML5 validation rules. Every input field uses the required attribute to prevent empty submissions.
+The Name field enforces 3 to 30 alphabetical characters using minlength="3", maxlength="30", and pattern="[A-Za-z ]+". 
+The Roll No field validates an exact 10-digit number using pattern="[0-9]{10}".
+It also includes a Chitkara Email ID field with type="email" for format checking, an Age number input restricted between 17 and 25 using min="17" and max="25",
+a Date of Birth picker capped at 2009-12-31 using max="2009-12-31", and a Password field requiring at least 8 characters via minlength="8".
+
+OUTPUT: A self-validating student registration webpage that checks user input formats, character lengths, number ranges, and date limits before allowing form submission.
