@@ -1,0 +1,17 @@
+PRACTICAL NO.: 5
+
+PRACTICAL TITLE: Design a College Event Webpage Embedding Multimedia Elements Using HTML5.
+
+AIM: To Create a event webpage, understand and implement HTML5 multimedia tags
+including <figure>, <img>, <figcaption>, <audio>, and <video> to integrate images, sound, and video content into a webpage.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5.
+
+DESCRIPTION: This practical presents a college event webpage for "Chitkara TechFest 2026" organized by Chitkara University.
+It displays an event banner inside a semantic <figure> element using the <img> tag with alternative text, custom dimensions (550x250), and a descriptive <figcaption>.
+It also embeds background theme music using the <audio> tag with playback controls and an MP3 source file ("Theme.mp3"),
+followed by a promotional video section using the <video> tag with custom dimensions (480x270), playback controls, and an MP4 video source ("Chitkara TechFest.mp4").
+
+OUTPUT: An interactive college event webpage displaying the TechFest banner with a caption along with playable audio and video controls.
