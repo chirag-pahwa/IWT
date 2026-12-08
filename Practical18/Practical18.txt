@@ -1,0 +1,23 @@
+PRACTICAL NO.: 18
+
+PRACTICAL TITLE:
+Developing a Web Page Layout using Bootstrap Grid System and Utility Classes.
+
+AIM:
+To design a responsive webpage layout using the Bootstrap 5 grid system (container, row, col-12, col-md-4) and built-in utility classes.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5, CSS3, and Bootstrap 5.3.3.
+
+DESCRIPTION:
+This practical creates a responsive webpage layout using Bootstrap 5 via CDN.
+It utilizes a centered container with a three-column grid (col-12 col-md-4) and spacing, background, border, 
+and typography utility classes (bg-light, p-4, text-primary, g-3, rounded) to display three equal-width content boxes on desktop screens
+that stack vertically on mobile devices.
+
+OUTPUT:
+A responsive webpage on a light background displaying a blue centered heading titled Bootstrap 5 Grid System above three white, bordered, rounded columns
+arranged side-by-side on desktop screens and stacked full-width on smaller mobile screens.
