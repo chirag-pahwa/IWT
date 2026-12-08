@@ -1,0 +1,18 @@
+PRACTICAL NO.: 4
+
+PRACTICAL TITLE: Design a Course Information Webpage Using Lists, Tables, and Hyperlinks in HTML5.
+
+AIM: To Create a course information webpage, understanding and implementing nested lists,
+structured tables, internal bookmark links, and external hyperlinks to organize academic course details on a webpage.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5.
+
+DESCRIPTION: This practical presents a course information webpage for "Introduction to Web Technologies (26CSE0106)".
+It features a navigation bar with internal anchor links (#syllabus, #scheme, #links) for quick page navigation. 
+The Course Outline section uses nested unordered lists (<ul> and <li>) to organize topics under HTML5 Basics and CSS3 Layouts.
+The Evaluation Scheme section uses a bordered HTML table (<table>, <tr>, <th>, <td>) displaying the course code, course name, lectures, practicals, and credits.
+Finally, the Important Links section provides external links to W3Schools Tutorials and MDN Web Docs using target="_blank" to open them in a new browser tab.
+
+OUTPUT: A structured course details webpage displaying the course syllabus in nested lists, the credit and evaluation scheme in a table, and clickable external reference links.
