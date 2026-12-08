@@ -1,0 +1,22 @@
+PRACTICAL NO.: 20
+
+PRACTICAL TITLE:
+Creating and Validating a Syntax-Error-Free Webpage using Semantic HTML5 and CSS3.
+
+AIM:
+To build and validate a clean webpage using semantic HTML5 tags (<nav>, <section>) and internal CSS3 with zero syntax errors.
+
+SOFTWARE USED:
+Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED:
+HTML5 and CSS3.
+
+DESCRIPTION:
+This practical creates a structured webpage titled Corrected Webpage featuring a dark blue navigation bar with links for Chitkara University (About and Contact) 
+and a centered hero section on a light blue-gray background. All HTML elements and CSS rules are properly nested, closed, and formatted to ensure standards-compliant,
+error-free rendering.
+
+OUTPUT:
+A clean webpage displaying a dark blue top navigation bar with white links above a centered, light-shaded hero banner reading Welcome to Chitkara
+and Validated HTML5 and CSS3 code with zero syntax errors.
