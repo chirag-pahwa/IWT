@@ -1,0 +1,18 @@
+PRACTICAL NO.: 6
+
+PRACTICAL TITLE: Design a Student Registration Form Using HTML5 Form Elements and Input Controls.
+
+AIM: To understand and implement HTML5 <form> elements, labels, various input types, dropdown menus, textareas, and action buttons to collect structured user data.
+
+SOFTWARE USED: Visual Studio Code and Google Chrome.
+
+TECHNOLOGY USED: HTML5.
+
+DESCRIPTION: This practical presents a "Student Registration Form" built using the <form> tag with the POST method.
+It utilizes <label> tags paired with various input controls for accessibility and user guidance,
+including a text field for Full Name with a placeholder, a masked password field, radio buttons for selecting Gender (Male/Female),
+and checkboxes for selecting multiple Skills (C, HTML5, CSS3). 
+It also incorporates a <select> dropdown menu with <option> tags to choose an academic branch (CSE (Core), CSE (AI), ECE),
+a multi-line <textarea> for entering a hostel or home address, and <button> elements to submit or reset the form.
+
+OUTPUT: An interactive student registration webpage containing labeled text fields, radio buttons, checkboxes, a branch selection dropdown, an address box, and functional Submit and Reset buttons.
